@@ -1,0 +1,137 @@
+﻿Pergunta 1,Condução de Trade até o RR 2 real/ descer stop só com boss validado,Divap em zona de liquidez,Entrada no Retese do Pavio do OB Divap,Gerenciamento,L/S,Liquidez confirmada com violação de fundo ou no trdr,Liquidez maior a Favor (opicional),MES,Open Interest & L/S.ratio,P/L,Psicologia,R:R,TRADE VALIDO,Viéis do Dia/ Contexto,esperar CHOCH micro 1m por exmplo
+BTC/USDT,No,Yes,Yes,Yes,LONG,No,Yes,Janeiro,No,"US$ 4,90",,2:1,INVALIDO,No,Yes
+BTC/USDT,No,Yes,Yes,Yes,LONG,Yes,Yes,Janeiro,No,"-US$ 4,24",,5:1,INVALIDO,No,No
+ETH/USDT,No,Yes,Yes,Yes,LONG,Yes,Yes,Janeiro,No,"US$ 1,10",,0:0,VALIDO,No,Yes
+ETH/USDT,No,No,Yes,Yes,SHORT,No,No,Janeiro,No,"-US$ 2,61",,0:0,INVALIDO,No,No
+ETH/USDT,No,Yes,No,Yes,SHORT,Yes,Yes,Janeiro,Yes,"US$ 4,93",,1.5:1,VALIDO,No,Yes
+LINK/USDT,No,Yes,No,No,SHORT,No,No,Janeiro,No,"-US$ 7,00",,0:0,INVALIDO,No,Yes
+BTC/USDT,No,Yes,No,No,SHORT,Yes,Yes,Janeiro,No,"US$ 24,28",,1:1,VALIDO,No,Yes
+BTC/USDT,No,No,No,Yes,SHORT,Yes,Yes,Janeiro,Yes,"-US$ 3,00",,3:1,INVALIDO,No,No
+BTC/USDT,No,Yes,No,Yes,SHORT,Yes,Yes,Janeiro,Yes,"-US$ 4,11",,,INVALIDO,No,No
+ETH/USDT,No,Yes,No,No,SHORT,Yes,Yes,Janeiro,Yes,"-US$ 26,63",,,INVALIDO,No,No
+ETH/USDT,No,No,No,Yes,SHORT,Yes,No,Janeiro,No,"-US$ 4,80",,,INVALIDO,No,No
+ETH/USDT,No,Yes,No,No,SHORT,Yes,No,Janeiro,No,"-US$ 70,72",Furia,,INVALIDO,No,No
+ETH/USDT,No,Yes,No,No,SHORT,Yes,No,Janeiro,No,"US$ 37,00",,,INVALIDO,No,No
+BTC/USDT,No,Yes,Yes,Yes,SHORT,Yes,Yes,Janeiro,No,"US$ 4,91",,,VALIDO,No,Yes
+ETH/USDT,No,Yes,No,No,SHORT,Yes,Yes,Janeiro,No,"US$ 29,11",,,VALIDO,No,Yes
+BTC/USDT,No,Yes,Yes,Yes,LONG,Yes,Yes,Janeiro,Yes,"US$ 5,00",,,VALIDO,No,Yes
+ETH/USDT,No,Yes,Yes,Yes,SHORT,Yes,No,Janeiro,No,"US$ 0,60",,,VALIDO,No,Yes
+BTC/USDT,No,No,No,No,LONG,Yes,No,Janeiro,Yes,"-US$ 10,00",,,INVALIDO,No,Yes
+ETH/USDT,No,Yes,Yes,Yes,LONG,Yes,No,Janeiro,Yes,"-US$ 5,60",,,VALIDO,No,Yes
+BTC/USDT,No,No,Yes,Yes,LONG,Yes,Yes,Janeiro,Yes,"US$ 11,00","Profissional, Tédio",,INVALIDO,No,Yes
+BTC/USDT,No,Yes,No,Yes,SHORT,Yes,No,Janeiro,Yes,"US$ 1,00",,,VALIDO,No,Yes
+BTC/USDT,No,No,Yes,Yes,SHORT,Yes,Yes,Janeiro,Yes,"-US$ 9,50",,,INVALIDO,No,Yes
+BTC/USDT,No,No,Yes,Yes,LONG,Yes,Yes,Janeiro,No,"US$ 1,52",,,INVALIDO,No,No
+BTC/USDT,No,No,No,Yes,SHORT,Yes,No,Janeiro,Yes,"US$ 3,27",,,INVALIDO,No,Yes
+BTC/USDT,No,No,No,Yes,SHORT,No,Yes,Janeiro,Yes,"US$ 4,22",,3:1,SMC,No,No
+BTC/USDT,No,No,Yes,Yes,LONG,Yes,No,Janeiro,No,"-US$ 2,50",,,INVALIDO,No,Yes
+BTC/USDT,No,Yes,Yes,Yes,LONG,Yes,Yes,Janeiro,Yes,"US$ 4,60",,,VALIDO,No,Yes
+BTC/USDT,No,No,No,Yes,SHORT,No,Yes,Janeiro,No,"-US$ 6,00",,,INVALIDO,No,No
+BTC/USDT,Yes,Yes,No,Yes,SHORT,Yes,No,Janeiro,Yes,"US$ 12,00",,2:1,SMC,No,No
+BTC/USDT,No,No,Yes,Yes,SHORT,Yes,No,Janeiro,Yes,"-US$ 5,76",,,INVALIDO,No,Yes
+BTC/USDT,No,No,No,Yes,SHORT,No,No,Janeiro,No,"-US$ 6,10",,,INVALIDO,No,No
+BTC/USDT,Yes,No,No,Yes,LONG,No,No,Janeiro,No,"US$ 9,71",,2:1,SMC,No,No
+BTC/USDT,No,No,No,Yes,SHORT,No,No,Janeiro,Yes,"US$ 2,70",,,INVALIDO,No,Yes
+XRP/USDT,No,No,No,No,SHORT,No,No,Janeiro,No,"US$ 1,88",,,WYCKOFF,No,No
+BTC/USDT,No,Yes,Yes,No,LONG,Yes,No,Janeiro,No,"-US$ 8,00",Tédio,,VALIDO,No,Yes
+BTC/USDT,No,No,Yes,No,LONG,No,Yes,Janeiro,No,"-US$ 13,80",Revenge Trading,,INVALIDO,No,Yes
+BTC/USDT,No,Yes,No,No,LONG,No,No,Janeiro,No,"-US$ 27,80",Revenge Trading,,INVALIDO,No,No
+BTC/USDT,No,No,No,Yes,SHORT,No,No,Janeiro,No,"-US$ 5,00",Revenge Trading,,SMC,Yes,No
+ETH/USDT,Yes,Yes,No,No,SHORT,Yes,No,Janeiro,No,"-US$ 10,00",Revenge Trading,,SMC,Yes,No
+RESULTADO FINAL JANEIRO,No,No,No,No,,No,No,Janeiro,No,,,,,No,No
+EXEMPLO/USDT,Yes,Yes,Yes,Yes,LONG,Yes,Yes,Fevereiro,Yes,"US$ 0,00",Profissional,3:1,VALIDO,Yes,Yes
+BTC/USDC,Yes,No,No,Yes,LONG,No,No,Fevereiro,No,"US$ 25,81",Profissional,,"SWING, VALIDO",No,No
+LINK/USDC,Yes,Yes,No,Yes,LONG,Yes,No,Fevereiro,No,"US$ 7,86",Profissional,,"SWING, VALIDO",No,No
+ETH/USDT,Yes,Yes,Yes,Yes,SHORT,Yes,Yes,Fevereiro,Yes,"-US$ 1,50",Profissional,2:1,VALIDO,No,Yes
+BTC/USDT,No,Yes,Yes,Yes,SHORT,Yes,No,Fevereiro,No,"US$ 8,79","Profissional, Revenge Trading, Tédio",1:1,VALIDO,No,Yes
+BTC/USDT,No,Yes,Yes,Yes,LONG,Yes,Yes,Fevereiro,Yes,"US$ 6,28",Profissional,1:1,VALIDO,Yes,Yes
+BTC/USDT,No,Yes,No,Yes,SHORT,Yes,Yes,Fevereiro,No,"-US$ 9,51",Profissional,0,"SMC, VALIDO",Yes,No
+BTC/USDT,No,No,Yes,Yes,LONG,No,Yes,Fevereiro,No,"-US$ 7,72",Revenge Trading,0,INVALIDO,Yes,Yes
+BTC/USDT,Yes,Yes,Yes,Yes,LONG,Yes,No,Fevereiro,Yes,"-US$ 10,67",Profissional,1:1.9/2:1,VALIDO,No,Yes
+BTC/USDT,Yes,No,No,Yes,SHORT,No,Yes,Fevereiro,Yes,"US$ 1,84","FOMO, Profissional, Revenge Trading",1:1.7/2:1,"SMC, VALIDO",Yes,No
+BTC/USDT,Yes,Yes,Yes,Yes,SHORT,Yes,Yes,Fevereiro,Yes,"US$ 25,00",Profissional,3:1,VALIDO,Yes,Yes
+BTC/USDT,No,No,No,Yes,SHORT,No,Yes,Fevereiro,Yes,"US$ 4,49",Profissional,1:1,"SMC, VALIDO",Yes,No
+BTC/USDT,No,No,No,Yes,SHORT,Yes,Yes,Fevereiro,No,"-US$ 4,53",Tédio,0,"SMC, VALIDO",Yes,No
+BTC/USDT,No,No,No,Yes,SHORT,No,Yes,Fevereiro,Yes,"-US$ 10,49","FOMO, Revenge Trading, Tédio",0,INVALIDO,Yes,No
+BTC/USDT,No,Yes,Yes,Yes,SHORT,Yes,Yes,Fevereiro,Yes,"US$ 10,90","Profissional, Revenge Trading",1:1.5,VALIDO,Yes,Yes
+BTC/USDT,Yes,Yes,Yes,Yes,SHORT,Yes,No,Fevereiro,No,"US$ 9,63",Profissional,2:1,VALIDO,No,Yes
+BTC/USDT,No,Yes,No,Yes,LONG,Yes,No,Fevereiro,No,"US$ 4,41",Profissional,1:1,VALIDO,No,Yes
+BTC/USDT,No,No,No,Yes,SHORT,No,No,Fevereiro,Yes,"-US$ 4,46","Profissional, Tédio",0,"SMC, VALIDO",Yes,No
+BTC/USDT,No,Yes,Yes,Yes,SHORT,No,No,Fevereiro,Yes,"-US$ 7,72",Revenge Trading,0,INVALIDO,Yes,Yes
+BTC/USDT,No,Yes,Yes,Yes,SHORT,Yes,No,Fevereiro,No,"-US$ 9,34",Profissional,0,VALIDO,No,Yes
+BTC/USDT,Yes,Yes,No,Yes,SHORT,Yes,No,Fevereiro,No,"US$ 4,00","FOMO, Profissional","1.9:2 ",VALIDO,No,Yes
+BTC/USDT,No,Yes,Yes,Yes,SHORT,Yes,Yes,Fevereiro,No,"US$ 8,00",Profissional,1.8/2  1.5:1,VALIDO,No,Yes
+BTC/USDT,No,Yes,Yes,Yes,SHORT,Yes,Yes,Fevereiro,Yes,"-US$ 10,26",Profissional,,VALIDO,No,Yes
+BTC/USDT,No,Yes,Yes,Yes,SHORT,Yes,No,Fevereiro,No,"-US$ 7,17",Tédio,,VALIDO,No,Yes
+BTC/USDT,Yes,Yes,No,Yes,SHORT,Yes,Yes,Fevereiro,Yes,"US$ 19,00",Profissional,2:1,VALIDO,Yes,Yes
+BTC/USDT,No,No,No,Yes,SHORT,Yes,No,Fevereiro,Yes,"-US$ 7,34",Tédio,,INVALIDO,No,Yes
+ETH/USDT,Yes,Yes,No,Yes,SHORT,No,Yes,Fevereiro,Yes,"US$ 9,19",Profissional,2:1,"SMC, VALIDO",Yes,No
+BTC/USDT,No,Yes,Yes,Yes,LONG,Yes,No,Fevereiro,No,"-US$ 6,28",Profissional,,VALIDO,No,Yes
+BTC/USDT,No,Yes,No,Yes,SHORT,Yes,No,Fevereiro,Yes,"-US$ 5,70",Profissional,,"SMC, VALIDO",Yes,No
+BTC/USDT,No,No,No,Yes,SHORT,No,No,Fevereiro,Yes,"-US$ 9,45","Excesso de Confiança, FOMO, Revenge Trading",,INVALIDO,Yes,No
+ETH/USDT,No,No,No,Yes,SHORT,No,Yes,Fevereiro,Yes,"-US$ 5,40",Profissional,,"SMC, VALIDO",Yes,No
+BTC/USDT,No,Yes,Yes,Yes,SHORT,Yes,Yes,Fevereiro,Yes,"-US$ 10,80",Profissional,,VALIDO,Yes,Yes
+BTC/USDT,No,Yes,Yes,Yes,SHORT,Yes,No,Fevereiro,Yes,"-US$ 9,34",Profissional,,VALIDO,No,Yes
+BTC/USDT,No,Yes,Yes,Yes,SHORT,Yes,No,Fevereiro,Yes,"US$ 4,11",Profissional,0.5:1,VALIDO,Yes,Yes
+BTC/USDT,No,No,No,Yes,LONG,No,No,Fevereiro,No,"US$ 4,33",Profissional,,"SWING, VALIDO",No,No
+BTC/USDT,No,Yes,Yes,Yes,SHORT,Yes,Yes,Fevereiro,No,"-US$ 6,77","Profissional, Tédio",,VALIDO,No,Yes
+BTC/USDT,Yes,Yes,Yes,Yes,SHORT,Yes,No,Fevereiro,No,"US$ 9,50",Profissional,2:1,VALIDO,No,Yes
+BTC/USDT,Yes,Yes,Yes,Yes,LONG,No,No,Fevereiro,No,"-US$ 5,54","Profissional, Tédio",,INVALIDO,Yes,Yes
+BTC/USDT,No,No,No,Yes,SHORT,No,No,Fevereiro,No,"-US$ 5,50","FOMO, Tédio",,"SMC, VALIDO",No,No
+BTC/USDT,No,No,No,Yes,LONG,No,No,Fevereiro,No,"-US$ 4,40","FOMO, Tédio",,"INVALIDO, SMC",No,No
+BTC/USDT,No,Yes,No,Yes,SHORT,No,Yes,Fevereiro,Yes,"US$ 9,53",Profissional,1:1,"SMC, VALIDO",Yes,No
+BTC/USDT,Yes,No,No,Yes,LONG,No,No,Fevereiro,No,"-US$ 5,39",Tédio,,"INVALIDO, SMC",No,No
+BTC/USDT,No,Yes,No,Yes,SHORT,No,No,Fevereiro,Yes,"US$ 9,86",Profissional,1.4:1,"VALIDO, WYCKOFF",Yes,Yes
+BTC/USDT,No,Yes,No,Yes,LONG,No,Yes,Fevereiro,No,"US$ 0,43",Profissional,,"SMC, VALIDO",No,No
+BTC/USDT,No,Yes,Yes,Yes,SHORT,Yes,Yes,Fevereiro,Yes,"-US$ 9,22",Profissional,,VALIDO,No,Yes
+BTC/USDT,No,Yes,No,Yes,SHORT,Yes,No,Fevereiro,No,"US$ 9,50",Revenge Trading,,VALIDO,No,Yes
+BTC/USDT,Yes,Yes,Yes,Yes,SHORT,Yes,Yes,Fevereiro,No,"US$ 12,90",Profissional,1.8,VALIDO,No,Yes
+XRP/USDT,No,Yes,Yes,Yes,LONG,Yes,Yes,Fevereiro,Yes,"-US$ 8,13",Profissional,,VALIDO,Yes,Yes
+XAU/USD,No,Yes,Yes,Yes,LONG,Yes,No,Fevereiro,No,"US$ 25,01",Profissional,1.5:1,VALIDO,Yes,Yes
+BTC/USDT,Yes,No,No,Yes,LONG,No,No,Fevereiro,No,"US$ 9,22","Excesso de Confiança, Profissional",,"SWING, VALIDO",No,No
+ETH/USDT,No,Yes,Yes,Yes,LONG,Yes,No,Fevereiro,No,"US$ 0,28","Profissional, Tédio",,VALIDO,No,Yes
+ETH/USDT,No,No,No,Yes,LONG,No,No,Fevereiro,No,"-US$ 6,78","Excesso de Confiança, Profissional",,"SWING, VALIDO",No,No
+LINK/USDT,No,Yes,Yes,Yes,LONG,Yes,Yes,Fevereiro,No,"-US$ 7,40",Profissional,,VALIDO,No,Yes
+ETH/USDT,No,No,No,Yes,LONG,No,No,Fevereiro,No,"-US$ 6,30",Revenge Trading,,"CISNE NEGRO, INVALIDO",No,No
+BTC/USDT,No,No,No,Yes,LONG,No,No,Fevereiro,No,"-US$ 10,00",Revenge Trading,,"CISNE NEGRO, INVALIDO",No,No
+BTC/USDT,No,Yes,No,Yes,SHORT,No,No,Fevereiro,Yes,"-US$ 9,00","FOMO, Profissional",,INVALIDO,Yes,No
+BTC/USDT,No,No,No,Yes,SHORT,No,No,Fevereiro,No,"-US$ 6,89",Tédio,,"SMC, VALIDO",No,No
+BTC/USDT,Yes,Yes,Yes,Yes,SHORT,Yes,No,Fevereiro,No,"US$ 16,38",Profissional,2:1,VALIDO,No,Yes
+USD/CAD,Yes,No,No,Yes,SHORT,No,No,Março,No,"-US$ 11,00",Profissional,0:0,"SMC, VALIDO",No,No
+XAU/USD,No,No,No,Yes,SHORT,No,No,Março,No,"US$ 26,08",Profissional,1.6:1,"SMC, VALIDO",No,No
+BTC/USDT,No,No,No,Yes,LONG,No,No,Março,No,"-US$ 8,59",Profissional,0:0,"SMC, VALIDO",No,No
+BTC/USDT,No,Yes,Yes,Yes,SHORT,Yes,Yes,Março,Yes,"-US$ 9,42","Impaciencia, Profissional",0:0,INVALIDO,Yes,No
+BTC/USDT,No,No,No,Yes,SHORT,No,No,Março,No,"-US$ 4,12","Impaciencia, Revenge Trading, Tédio",0:0,INVALIDO,No,No
+BTC/USDT,No,No,No,Yes,SHORT,No,No,Março,No,"-US$ 6,30",Tédio,0:0,INVALIDO,No,No
+BTC/USDT,No,No,No,Yes,SHORT,No,No,Março,No,"-US$ 8,70","Excesso de Confiança, Furia, Impaciencia, Revenge Trading, Tédio",0:0,INVALIDO,No,No
+BTC/USDT,Yes,No,No,Yes,LONG,No,Yes,Março,Yes,"US$ 18,58",Profissional,2.5:1,"SMC, VALIDO",Yes,Yes
+BTC/USDT,Yes,No,No,Yes,LONG,No,No,Março,No,"US$ 16,91","Excesso de Confiança, FOMO, Profissional",1:1,"SWING, VALIDO",No,No
+BTC/USDT,No,Yes,Yes,Yes,LONG,Yes,Yes,Março,Yes,"US$ 5,21",Impaciencia,0.8:1,INVALIDO,Yes,No
+USD/JPY,No,No,No,Yes,LONG,No,No,Março,No,"US$ 9,27",Profissional,1.3:1,"SMC, VALIDO",No,No
+BTC/USDT,No,Yes,Yes,Yes,LONG,Yes,No,Março,Yes,"-US$ 10,94",Profissional,0:0,VALIDO,Yes,Yes
+XAU/USD,No,No,No,Yes,SHORT,No,No,Março,No,"-US$ 13,72",Tédio,0:0,INVALIDO,No,No
+SP500,No,No,No,No,LONG,No,No,Março,No,"-US$ 20,76","FOMO, Impaciencia",0:0,"SMC, VALIDO",No,Yes
+EUR/USD,No,No,No,Yes,SHORT,No,No,Março,No,"-US$ 15,90",Profissional,0:0,"SMC, VALIDO",No,No
+BTC/USDT,Yes,Yes,Yes,Yes,SHORT,Yes,Yes,Março,Yes,"US$ 22,11",Profissional,2:1,VALIDO,Yes,Yes
+BTC/USDT,No,No,No,Yes,LONG,Yes,No,Março,No,"-US$ 11,18","FOMO, Profissional",0:0,INVALIDO,No,No
+BTC/USDT,No,Yes,No,Yes,SHORT,Yes,Yes,Março,Yes,"-US$ 8,08",Profissional,0:0,VALIDO,Yes,Yes
+BTC/USDT,No,No,No,Yes,LONG,No,No,Março,No,"-US$ 13,11",Excesso de Confiança,0:0,"SWING, VALIDO",No,No
+BTC/USDT,No,Yes,Yes,Yes,SHORT,Yes,No,Março,Yes,"-US$ 12,46",Profissional,0:0,VALIDO,Yes,Yes
+XAU/USD,No,No,No,Yes,SHORT,No,No,Março,No,"-US$ 9,86","Impaciencia, Profissional",1.4:2 / 0:0,"SMC, VALIDO",No,No
+USD/JPY,No,Yes,Yes,Yes,LONG,Yes,Yes,Março,No,"-US$ 15,51","Profissional, Revenge Trading",1.1 / 0:0,VALIDO,Yes,Yes
+BTC/USDT,No,No,No,Yes,SHORT,No,No,Março,No,"-US$ 16,63","Logistico, Revenge Trading",0:0,"CISNE NEGRO, INVALIDO",No,No
+ETH/USDT,No,No,No,Yes,SHORT,No,No,Março,No,"-US$ 16,20","Furia, Logistico, Revenge Trading",0:0,"CISNE NEGRO, INVALIDO",No,No
+BTC/USDT,Yes,No,No,Yes,LONG,Yes,Yes,Março,Yes,"-US$ 9,42",Profissional,0:0,"SMC, VALIDO",Yes,No
+BTC/USDT,No,Yes,Yes,Yes,LONG,Yes,No,Março,Yes,"-US$ 9,12",Revenge Trading,0:0,INVALIDO,Yes,Yes
+BTC/USDT,No,No,No,No,LONG,No,No,Março,No,"-US$ 17,00","Furia, Revenge Trading",,INVALIDO,No,No
+USD/JPY,No,No,No,Yes,SHORT,No,No,Março,No,"-US$ 7,41",Profissional,,"SMC, VALIDO",No,No
+BTC/USDT,No,No,No,Yes,LONG,No,Yes,Março,Yes,"-US$ 9,67",Profissional,,"SMC, VALIDO",Yes,No
+ETH/USDT,No,Yes,Yes,Yes,LONG,Yes,Yes,Março,Yes,"-US$ 5,86",FOMO,,INVALIDO,Yes,Yes
+GBP/USD,No,No,No,Yes,SHORT,No,No,Março,No,"US$ 9,10","FOMO, Furia, Profissional",1:1,"SMC, VALIDO",No,No
+ETH/USDT,No,Yes,Yes,Yes,LONG,Yes,No,Março2,No,"US$ 3,32","Profissional, Tédio",1:1,VALIDO,Yes,Yes
+XAU/USD,No,No,No,Yes,LONG,No,No,Março2,No,"-US$ 9,58","Impaciencia, Tédio",0:0,INVALIDO,No,No
+BTC/USDT,No,Yes,Yes,Yes,SHORT,No,No,Março2,No,"-US$ 7,37",Profissional,0:0,INVALIDO,No,Yes
+BTC/USDT,No,No,Yes,Yes,LONG,Yes,Yes,Março2,Yes,"US$ 5,67",Profissional,"2:1 , 1:1","SMC, VALIDO",Yes,Yes
+BTC/USDT,No,Yes,Yes,Yes,SHORT,Yes,No,Março2,No,"-US$ 3,81",Profissional,0:0,VALIDO,No,Yes
+BTC/USDT,Yes,Yes,Yes,Yes,LONG,Yes,Yes,Março2,Yes,"US$ 9,18",Profissional,2:1,VALIDO,Yes,Yes
+BTC/USDT,No,Yes,Yes,Yes,LONG,Yes,Yes,Março2,Yes,,Profissional,,VALIDO,Yes,Yes
